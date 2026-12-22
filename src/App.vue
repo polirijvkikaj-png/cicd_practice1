@@ -234,6 +234,7 @@ const photos = [
       </div>
     </section>
 
+    <PlaceCard/>
     <!-- Footer -->
     <footer>
       <h2>🌿 NAN TRAVEL</h2>
